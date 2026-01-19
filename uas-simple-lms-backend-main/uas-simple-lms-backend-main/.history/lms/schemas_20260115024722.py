@@ -1,0 +1,20 @@
+from ninja import Schema
+from typing import Optional
+
+class UserRegisterSchema(Schema):
+    username: str
+    password: str
+    role: str  # "admin" | "dosen" | "mahasiswa"
+
+class LoginSchema(Schema):
+    username: str
+    password: str
+
+class CourseCreateSchema(Schema):
+    title: str
+    description: Optional[str] = None
+
+class CourseSchema(Schema):
+    id: int
+    title: str
+    description: Optional[str]

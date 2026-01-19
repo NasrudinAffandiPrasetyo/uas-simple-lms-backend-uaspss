@@ -1,0 +1,17 @@
+{
+  "username": "admin1",
+  "password": "admin123",
+  "role": "admin"
+}
+
+{
+  "username": "mhs1",
+  "password": "mhs123",
+  "role": "mahasiswa"
+}
+
+{
+  "username": "dosen1",
+  "password": "dosen123",
+  "role": "dosen"
+}
